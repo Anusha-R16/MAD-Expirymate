@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color Palette -->
+    <color name="primary_forest_green">#174D3A</color>
+    <color name="dark_green">#103829</color>
+    <color name="accent_emerald">#35A875</color>
+    <color name="bg_cream">#F7F8F3</color>
+    <color name="white_card">#FFFFFF</color>
+    <color name="text_primary">#202C25</color>
+    <color name="text_secondary">#78847B</color>
+    <color name="border_color">#E3E9E2</color>
+    <color name="light_green">#E8F3EC</color>
+
+    <!-- Additional UI Helper Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="error_red">#D32F2F</color>
+    <color name="card_stroke_selected">#35A875</color>
+    <color name="card_bg_selected">#E8F3EC</color>
+    <color name="ripple_green">#2635A875</color>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ExpiryMate" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_emerald</item>
+        <item name="colorOnPrimary">@color/dark_green</item>
+        <item name="colorPrimaryContainer">@color/dark_green</item>
+        <item name="colorOnPrimaryContainer">@color/light_green</item>
+
+        <item name="colorSecondary">@color/accent_emerald</item>
+        <item name="colorOnSecondary">@color/dark_green</item>
+
+        <item name="android:windowBackground">@color/bg_cream</item>
+        <item name="colorSurface">@color/white_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <item name="android:statusBarColor">@color/dark_green</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.ExpiryMate" parent="Base.Theme.ExpiryMate" />
+</resources>
