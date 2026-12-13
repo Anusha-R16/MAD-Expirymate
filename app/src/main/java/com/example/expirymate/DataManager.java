@@ -32,9 +32,9 @@ public class DataManager {
         products.add(new Product(
                 "p_001",
                 "Fresh Organic Whole Milk (1L)",
-                4.50,
+                80.00,
                 40.0,
-                2.70,
+                48.00,
                 15,
                 "2025-05-18",
                 defaultShopkeeper
@@ -43,9 +43,9 @@ public class DataManager {
         products.add(new Product(
                 "p_002",
                 "Artisan Whole Wheat Bread",
-                3.20,
+                60.00,
                 50.0,
-                1.60,
+                30.00,
                 8,
                 "2025-05-16",
                 defaultShopkeeper
@@ -54,9 +54,9 @@ public class DataManager {
         products.add(new Product(
                 "p_003",
                 "Greek Style Plain Yogurt (500g)",
-                5.00,
+                120.00,
                 30.0,
-                3.50,
+                84.00,
                 12,
                 "2025-05-20",
                 defaultShopkeeper
@@ -65,9 +65,9 @@ public class DataManager {
         products.add(new Product(
                 "p_004",
                 "Fresh Strawberries Pack (250g)",
-                6.00,
+                180.00,
                 60.0,
-                2.40,
+                72.00,
                 5,
                 "2025-05-15",
                 defaultShopkeeper
@@ -76,9 +76,9 @@ public class DataManager {
         products.add(new Product(
                 "p_005",
                 "Cheddar Cheese Slices (200g)",
-                4.80,
+                240.00,
                 25.0,
-                3.60,
+                180.00,
                 20,
                 "2025-05-22",
                 defaultShopkeeper

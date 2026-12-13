@@ -82,8 +82,8 @@ public class ProductAdapter extends RecyclerView.Adapter<ProductAdapter.ProductV
             tvName.setText(product.getName());
             tvDiscountBadge.setText(String.format(Locale.getDefault(), "%.0f%% OFF", product.getDiscount()));
             tvExpiry.setText(String.format("Expires: %s", product.getExpiryDate()));
-            tvDiscountedPrice.setText(String.format(Locale.getDefault(), "$%.2f", product.getDiscountedPrice()));
-            tvOriginalPrice.setText(String.format(Locale.getDefault(), "$%.2f", product.getOriginalPrice()));
+            tvDiscountedPrice.setText(String.format(Locale.getDefault(), "₹%.2f", product.getDiscountedPrice()));
+            tvOriginalPrice.setText(String.format(Locale.getDefault(), "₹%.2f", product.getOriginalPrice()));
             tvStock.setText(String.format(Locale.getDefault(), "Stock: %d items", product.getQuantity()));
 
             if (isShopkeeperView) {

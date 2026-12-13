@@ -102,8 +102,8 @@ public class ProductDetailActivity extends AppCompatActivity {
         tvProductName.setText(targetProduct.getName());
         tvDiscountBadge.setText(String.format(Locale.getDefault(), "%.0f%% OFF", targetProduct.getDiscount()));
         tvExpiryDate.setText(String.format("Expires: %s", targetProduct.getExpiryDate()));
-        tvDiscountedPrice.setText(String.format(Locale.getDefault(), "$%.2f", targetProduct.getDiscountedPrice()));
-        tvOriginalPrice.setText(String.format(Locale.getDefault(), "$%.2f", targetProduct.getOriginalPrice()));
+        tvDiscountedPrice.setText(String.format(Locale.getDefault(), "₹%.2f", targetProduct.getDiscountedPrice()));
+        tvOriginalPrice.setText(String.format(Locale.getDefault(), "₹%.2f", targetProduct.getOriginalPrice()));
         tvStockAvailable.setText(String.format(Locale.getDefault(), "Available Stock: %d items", targetProduct.getQuantity()));
 
         updateTotals();
@@ -112,7 +112,7 @@ public class ProductDetailActivity extends AppCompatActivity {
     private void updateTotals() {
         tvOrderQty.setText(String.valueOf(selectedQty));
         double grandTotal = targetProduct.getDiscountedPrice() * selectedQty;
-        tvTotalPrice.setText(String.format(Locale.getDefault(), "$%.2f", grandTotal));
+        tvTotalPrice.setText(String.format(Locale.getDefault(), "₹%.2f", grandTotal));
     }
 
     private void handlePlaceOrder() {

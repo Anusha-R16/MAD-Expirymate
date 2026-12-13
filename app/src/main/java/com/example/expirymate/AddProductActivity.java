@@ -126,12 +126,12 @@ public class AddProductActivity extends AppCompatActivity {
                 if (discPercent < 0.0) discPercent = 0.0;
 
                 currentCalculatedPrice = origPrice * (1.0 - (discPercent / 100.0));
-                tvCalculatedPrice.setText(String.format(Locale.getDefault(), "$%.2f", currentCalculatedPrice));
+                tvCalculatedPrice.setText(String.format(Locale.getDefault(), "₹%.2f", currentCalculatedPrice));
             } catch (NumberFormatException e) {
-                tvCalculatedPrice.setText("$0.00");
+                tvCalculatedPrice.setText("₹0.00");
             }
         } else {
-            tvCalculatedPrice.setText("$0.00");
+            tvCalculatedPrice.setText("₹0.00");
         }
     }
 

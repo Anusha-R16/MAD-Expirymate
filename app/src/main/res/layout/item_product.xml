@@ -75,7 +75,7 @@
                 android:id="@+id/tv_item_discounted_price"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                tools:text="$2.70"
+                tools:text="₹48.00"
                 android:textColor="@color/accent_emerald"
                 android:textSize="20sp"
                 android:textStyle="bold" />
@@ -85,7 +85,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
-                tools:text="$4.50"
+                tools:text="₹80.00"
                 android:textColor="@color/text_secondary"
                 android:textSize="14sp" />
         </LinearLayout>

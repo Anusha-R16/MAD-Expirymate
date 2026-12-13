@@ -62,7 +62,7 @@ public class OrderAdapter extends RecyclerView.Adapter<OrderAdapter.OrderViewHol
             tvStatus.setText(String.format("STATUS: %s", order.getStatus()));
             tvProductName.setText(order.getProductName());
             tvQuantity.setText(String.format(Locale.getDefault(), "Quantity: %d items", order.getQuantity()));
-            tvTotal.setText(String.format(Locale.getDefault(), "Total: $%.2f", order.getTotalPrice()));
+            tvTotal.setText(String.format(Locale.getDefault(), "Total: ₹%.2f", order.getTotalPrice()));
         }
     }
 }
